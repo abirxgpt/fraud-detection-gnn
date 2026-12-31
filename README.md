@@ -1,6 +1,6 @@
-<img src="docs/sleeve.png" align="right" width="260" alt="Record sleeve for Fraud GNN: a network of black dots with one red ring in it">
-
 # Finding fraud in the Bitcoin graph
+
+<img src="docs/sleeve.png" align="right" width="260" alt="Record sleeve for Fraud GNN: a network of black dots with one red ring in it">
 
 A graph neural network that spots illicit Bitcoin transactions by looking at who pays whom, and not only at each payment by itself.
 
