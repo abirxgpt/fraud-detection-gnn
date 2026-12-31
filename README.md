@@ -71,6 +71,6 @@ The experiments are in [the notebook](notebooks/Fraud_Detection_Through_GNN.ipyn
 
 ## Credit
 
-Data: M. Weber and others, [Anti-Money Laundering in Bitcoin](https://arxiv.org/abs/1908.02591), 2019. Built with [PyTorch Geometric](https://pyg.org).
+Data: M. Weber and others, [Anti-Money Laundering in Bitcoin](https://arxiv.org/abs/1908.02591), 2019. Built with [PyTorch Geometric](https://github.com/pyg-team/pytorch_geometric).
 
 MIT licence. By [Abir Gupta](https://github.com/abirxgpt).
