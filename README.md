@@ -6,6 +6,8 @@ A graph neural network that spots illicit Bitcoin transactions by looking at who
 
 It is trained on the [Elliptic dataset](https://www.kaggle.com/datasets/ellipticco/elliptic-data-set): 203,769 real transactions joined by 234,355 payments, each described by 166 numbers. Only 4,545 are known to be illicit.
 
+<br clear="right">
+
 ## Results
 
 The trained model in this repo, on 9,313 labelled transactions it never saw in training:
